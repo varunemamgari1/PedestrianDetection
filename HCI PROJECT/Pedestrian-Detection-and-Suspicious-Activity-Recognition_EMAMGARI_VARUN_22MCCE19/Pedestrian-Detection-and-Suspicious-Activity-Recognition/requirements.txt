@@ -1,0 +1,14 @@
+streamlit
+opencv-python-headless
+torch
+torchvision
+ultralytics
+lap
+numpy
+Pillow
+fastapi
+uvicorn[standard]
+python-multipart
+anthropic
+imageio-ffmpeg
+faster-whisper

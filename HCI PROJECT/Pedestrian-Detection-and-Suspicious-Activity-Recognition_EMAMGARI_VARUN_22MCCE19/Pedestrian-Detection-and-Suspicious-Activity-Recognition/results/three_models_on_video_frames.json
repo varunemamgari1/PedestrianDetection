@@ -1,0 +1,171 @@
+[
+ {
+  "t": 6.6,
+  "YOLOv8": {
+   "people": 5,
+   "ms": 190.3,
+   "counts": {
+    "person": 5,
+    "truck": 1
+   }
+  },
+  "SSD": {
+   "people": 4,
+   "ms": 762.0,
+   "counts": {
+    "person": 4
+   }
+  },
+  "Faster R-CNN": {
+   "people": 6,
+   "ms": 4265.7,
+   "counts": {
+    "person": 6,
+    "car": 2,
+    "truck": 1
+   }
+  }
+ },
+ {
+  "t": 19.8,
+  "YOLOv8": {
+   "people": 7,
+   "ms": 101.1,
+   "counts": {
+    "person": 7,
+    "truck": 1
+   }
+  },
+  "SSD": {
+   "people": 6,
+   "ms": 764.1,
+   "counts": {
+    "person": 6
+   }
+  },
+  "Faster R-CNN": {
+   "people": 7,
+   "ms": 4400.7,
+   "counts": {
+    "person": 7,
+    "car": 1,
+    "truck": 1,
+    "bird": 1,
+    "backpack": 1
+   }
+  }
+ },
+ {
+  "t": 33.1,
+  "YOLOv8": {
+   "people": 6,
+   "ms": 104.5,
+   "counts": {
+    "person": 6,
+    "truck": 1
+   }
+  },
+  "SSD": {
+   "people": 5,
+   "ms": 773.3,
+   "counts": {
+    "person": 5
+   }
+  },
+  "Faster R-CNN": {
+   "people": 6,
+   "ms": 4226.1,
+   "counts": {
+    "person": 6,
+    "car": 1,
+    "truck": 1,
+    "bird": 1
+   }
+  }
+ },
+ {
+  "t": 46.3,
+  "YOLOv8": {
+   "people": 4,
+   "ms": 106.0,
+   "counts": {
+    "person": 4,
+    "truck": 1
+   }
+  },
+  "SSD": {
+   "people": 0,
+   "ms": 798.9,
+   "counts": {}
+  },
+  "Faster R-CNN": {
+   "people": 4,
+   "ms": 4130.7,
+   "counts": {
+    "person": 4,
+    "car": 1,
+    "truck": 1,
+    "bird": 1
+   }
+  }
+ },
+ {
+  "t": 59.6,
+  "YOLOv8": {
+   "people": 6,
+   "ms": 106.7,
+   "counts": {
+    "person": 6,
+    "truck": 1
+   }
+  },
+  "SSD": {
+   "people": 4,
+   "ms": 748.5,
+   "counts": {
+    "person": 4
+   }
+  },
+  "Faster R-CNN": {
+   "people": 6,
+   "ms": 4274.8,
+   "counts": {
+    "person": 6,
+    "backpack": 2,
+    "car": 1,
+    "truck": 1,
+    "bird": 1,
+    "skateboard": 1
+   }
+  }
+ },
+ {
+  "t": 72.8,
+  "YOLOv8": {
+   "people": 7,
+   "ms": 94.2,
+   "counts": {
+    "person": 7,
+    "truck": 1
+   }
+  },
+  "SSD": {
+   "people": 3,
+   "ms": 719.3,
+   "counts": {
+    "person": 3,
+    "car": 1
+   }
+  },
+  "Faster R-CNN": {
+   "people": 8,
+   "ms": 4004.1,
+   "counts": {
+    "person": 8,
+    "car": 2,
+    "truck": 1,
+    "bird": 1
+   }
+  }
+ }
+]
